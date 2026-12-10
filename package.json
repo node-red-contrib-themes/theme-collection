@@ -37,7 +37,7 @@
     },
     "homepage": "https://github.com/node-red-contrib-themes/theme-collection#readme",
     "devDependencies": {
-        "chokidar": "6.0.0",
+        "chokidar": "6.0.1",
         "command-line-args": "6.0.2",
         "ora": "10.0.0",
         "prettier": "3.10.2",
