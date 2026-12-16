@@ -39,7 +39,7 @@
         "command-line-args": "6.0.2",
         "ora": "10.0.0",
         "prettier": "3.10.3",
-        "sass-embedded": "1.109.0"
+        "sass-embedded": "2.0.0"
     },
     "node-red": {
         "version": ">=5.0",
