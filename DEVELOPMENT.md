@@ -47,7 +47,7 @@ After creating the new theme, add its name to the ["Theme list"][theme-list] sec
 > 1. Run the following command:
 >
 > ```shell
-> npm run vscode:build example-name
+> npm run vscode-theme example-name
 > ```
 >
 > _Replace `example-name` with the name of the theme being created._
