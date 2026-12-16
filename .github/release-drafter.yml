@@ -1,7 +1,7 @@
 ---
 name-template: "$RESOLVED_VERSION"
 tag-template: "$RESOLVED_VERSION"
-change-template: "* $TITLE ([#$NUMBER]($URL)) @$AUTHOR"
+change-template: "* $CHANGE_TITLE ($CHANGE_REFERENCE) $CHANGE_AUTHORS"
 template: |
   # What’s changed
 
